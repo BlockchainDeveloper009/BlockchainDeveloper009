@@ -48,7 +48,7 @@ I specialize in building the bridge between **AI-native engineering** and **ente
 ---
 
 ### 📫 Connect with Me
-* **LinkedIn:** [linkedin.com/in/your-profile]
+* **LinkedIn:** https://www.linkedin.com/in/harish-g-krishnamurthy/
 * **Email:** blkcdev@gmail.com
 * **Location:** Santa Clara, CA
 
